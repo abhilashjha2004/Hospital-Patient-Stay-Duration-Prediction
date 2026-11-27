@@ -1,0 +1,11 @@
+{
+    "dataset_total": 100000,
+    "train_count": 80175,
+    "test_count": 19825,
+    "best_rmse_model": "Gradient Boosted Trees",
+    "best_mae_model": "Gradient Boosted Trees",
+    "best_r2_model": "Gradient Boosted Trees",
+    "best_rmse": 0.6573,
+    "best_mae": 0.4696,
+    "best_r2": 0.9224
+}

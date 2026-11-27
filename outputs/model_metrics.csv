@@ -1,0 +1,5 @@
+Model,RMSE,MAE,R2
+Linear Regression,1.1563,0.8763,0.7599
+Decision Tree,1.0901,0.8428,0.7866
+Random Forest,0.9875,0.7558,0.8249
+Gradient Boosted Trees,0.6573,0.4696,0.9224
